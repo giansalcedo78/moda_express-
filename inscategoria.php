@@ -3,7 +3,7 @@ require_once("Conexion.php");
 
 if(isset($_POST['btenv'])){
 	$sql = sprintf("INSERT INTO categoria(nomc) VALUES ('%s')",$_POST['txtnom']);
-	echo $sql;
+	//echo $sql;
 	$rs = mysqli_query($con, $sql) or die("error al crear categoria");
 
 }
